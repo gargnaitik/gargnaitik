@@ -65,11 +65,3 @@ A multi-agent travel planner with guardrails and human approval.
 
 **ML & AI:** PyTorch · TensorFlow · Scikit-learn · LightGBM · LangChain · Hugging Face · NumPy · Pandas
 **MLOps:** MLflow · TensorBoard · Docker
-
-## 🏆 Achievements
-
-- 🥇 1st place, **WEBKRITI** web development contest
-- 🏅 Winner, Intra-College Hardware Workshop Hackathon
-- 🏟️ Sports Secretary: events with **2,000+** participants
-- 🎭 Coordinator, Cultural Division, Infotsav: grew registrations by **5,000+**
-- 🧠 **400+** LeetCode problems in C++ · JEE Main 2024: **98.76** percentile
